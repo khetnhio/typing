@@ -1,0 +1,9 @@
+.venv
+.vscode
+__pycache__
+typing_history.json
+typing_debug.json
+Scholasma.html
+counter.html
+excel_merger.py
+images/*

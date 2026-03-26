@@ -1,0 +1,894 @@
+Official version in N:\Common\QMS Docs
+
+
+ Standard Operating Procedure Effective Date: 12/07/2024 
+Management of Safety Information Document ID: SOP-PV-05 v5.0 
+
+ 
+
+SD_SOP Template_v4.0_23-07-2018 Confidential and Proprietary 
+ Page 2/19 
+
+identification number, tracking, duplicate check, assessment, report preparation, submission to the 
+competent authorities and follow-up), as appropriate 
+• Handles medical information enquiries (MIE) received directly from the reporter in the process of 
+collection of safety information is handled as per SOP-MI-01_Medical Information Enquiries and 
+requests the medical information enquiry identification number/code assigned by Medwork and the 
+client 
+• Ensures that product quality defects (PQD) and falsified medicinal product (FMP) reports received at 
+Medwork directly from the reporter in the process of collection of safety information are appropriately 
+forwarded to the addressee designated by the client concerned within 1 working day, and are 
+registered in SD_MIE, PQD, FMP Reports Tracker; requests the client’s relevant department to provide 
+the number/code assigned to the product quality defect report 
+• Ensures that documentation related to the management of safety reports is appropriately filed per 
+client and per safety report 
+Safety Information Administrative Assistant (SIAdm): 
+• Is involved in the process of safety information management in order to provide relevant 
+administrative support as necessary 
+Medical Advisor: 
+• Is involved in the assessment of safety information, as necessary 
+• Evaluates the safety information reports prepared as per 5.3, from a medical point of view 
+• Forwards the available information to the Signal Management Process Leader within 1 working day, 
+in case a signal is detected 
+Safety Information Process Leader: 
+• Is responsible for maintaining an oversight of the management of safety information 
+• Ensures the SD_Safety Report Tracker is checked daily to ensure correct completion of the 
+columns/cells associated with the timely submission of cases to the competent authorities (i.e. 
+“Report Seriousness”, “Day 0 for submission”)  
+• Ensures that the current MedDRA version is always available for use 
+• Ensures that the SD_Safety Report Follow-up Tracker is checked on a weekly basis for the identification 
+of pending follow-ups  
+5 PROCEDURE 
+5.1 General Considerations 
+Adequately qualified members of the pharmacovigilance (PV) department shall be appointed as Process 
+Owners to be responsible for the appropriate management of safety information, i.e. as Safety Information 
+Associates (SIA). The SIA responsible for ensuring that a safety information report is appropriately handled 
+until completion shall hereinafter be referred to as the “Handler”. 
+Additionally, appropriately trained Administrative Assistants/Pharmacovigilance Officers (i.e. Safety 
+Information Administrative Assistants, SIAdm) shall also be involved in the process of safety information 
+management in order to provide relevant administrative support, as necessary. 
+A Safety Information Process Leader shall also be appointed as responsible for maintaining an oversight of the 
+management of safety information. Multiple Process Leaders may be appointed, as appropriate and 
+necessary. 
+5.2 Management of Safety Information 
+5.2.1 Preliminary Safety Information Report Evaluation 
+In order to ensure compliance with legal/regulatory requirements, a preliminary evaluation of each report 
+shall be performed upon receipt of the report by the Handler. The evaluation shall constitute in determining 
+whether the report could potentially qualify for submission to the competent authorities and in which 
+timelines. In case of doubt, the most conservative approach shall be adopted. The preliminary evaluation shall 
+be performed both in cases where Medwork is responsible for performing the submission and in cases where 
+Medwork is responsible for monitoring the submission. 
+The result of the evaluation may be one of the following: 
+• Does not qualify for submission 
+• Qualifies for 15-day submission 
+• Qualifies for 90-day submission 
+The Handler may also characterise a report as “No case”, when it is considered that the report does not contain 
+any safety information.  
+When Medwork is not responsible for performing or monitoring the submission, this shall be captured during 
+the preliminary evaluation as “Assessment for submission requirement not performed by Medwork”. 
+The preliminary evaluation shall be documented by the Handler on the source document and shall be verified 
+by an adequately experienced SIA, other than the Handler. The evaluation and its verification shall be 
+completed within 1 working day from the date of assignment to the Handler.  
+The result of the preliminary evaluation is not binding and may change during further handling of the report, 
+with the exception of reports characterized as “No case” during preliminary evaluation, which shall receive no 
+further handling. Any change to the preliminary evaluation shall only be reflected in the respective SD_Safety 
+Information Evaluation Form (as per section 5.2.2 below), without the need to change the preliminary 
+evaluation initially documented on the source document. 
+5.2.2 Characterisation of Safety Information Report 
+Taking into consideration the relevant definitions (as per section 6), the Handler shall characterise each safety 
+information report received as follows: 
+• Individual Case Safety Report (ICSR) 
+• Adverse Event Report (AER) 
+• Special Situation Report (SSR) 
+• Relevant Safety Information (RSI) 
+and shall ensure that this characterisation is documented in SD_Safety Information Evaluation Form. 
+The characterisation of safety information may change during its management.  
+5.2.3 Medical Information Enquiries/Product Quality Defects/Falsified Medicinal Product Reports 
+Medical information enquiries received at Medwork directly from the reporter in the process of collection of 
+safety information shall be handled by the Handler as per SOP-MI-01_Medical Information Enquiries. The 
+Handler shall also request the Medical Information Associate/Project Owner to provide the medical 
+information enquiry identification number/code assigned by Medwork and the client.  
+The Handler shall ensure that product quality defects (PQD) and falsified medicinal product (FMP) reports 
+received at Medwork directly from the reporter in the process of collection of safety information are 
+forwarded to the addressee designated by the client concerned in writing, within 1 working day from the date 
+when the safety information report was received at Medwork. 
+The Handler shall register product quality defects (PQD) and falsified medicinal product (FMP) reports in 
+SD_MIE, PQD, FMP Reports Tracker.  
+For all safety information reports associated with a product quality defect, the Handler shall request the 
+client’s relevant department to provide the number/code assigned to the product quality defect report.  
+5.2.4 Detection and Management of Duplicates 
+Following characterization of the safety information report, the Handler shall screen SD_Safety Information 
+Tracker for the identification of possible duplicates based on the available information (e.g. gender, age, date 
+of birth, safety information and product/active substance information).   
+For literature reports duplicate search shall also be performed using information regarding the literature 
+reference and the publication’s author. For ICSRs identified during the screening of the results of EMA MLM 
+service (as per SOP-GEN-08_Global Medical Literature Monitoring) and for ICSRs downloaded from the 
+EudraVigilance EVWEB ICSR download functionality, as per SOP-PV-07_ Downloading ICSRs – PV Obligation 
+Reports (L2A) from EudraVigilance, duplicate search shall also be performed using the Worldwide Unique Case 
+Identification Number. For reports originating from organised data collection systems (ODCS) information on 
+the study subject/patient ID shall also be used during duplicate search.   
+If two or more safety information reports are identified as potential duplicates, the available information shall 
+be assessed, so that the duplication is either confirmed or refuted. When further information is needed, 
+attempts to collect it from the reporter shall be made as per section 5.4. 
+If a duplicate is identified, the report shall be registered as “follow-up” to the initial report, even if no 
+additional information is included in the report. 
+In case a report is identified as a duplicate following its registration, the most recently registered report shall 
+be nullified, and the initial report shall be updated in the form of a follow-up report with any additional 
+relevant information from the nullified case. 
+5.2.5 Identification Number 
+Upon receipt, all safety information reports (ICSRs, AERs, SSRs and RSI) shall be assigned a unique identification 
+number in a sequential and chronological order.   
+The format of the identification number shall be CC-CLIENT/PROJECT -MMYYn where: 
+• CC is the country code of the country of the primary source of the report 
+• CLIENT/PROJECT is: 
+o the EudraVigilance Organisation ID of the client or 
+o an ID assigned by Medwork for the client/project (e.g. abbreviated name of the client/project) 
+• MM and YY is the month and year when safety information was received at Medwork 
+• n is a sequential number 
+Separate numbering shall be applied per client. 
+5.2.6 Registration of Safety Information 
+Within 2 working days from the date safety information was identified/received at Medwork, the Handler shall 
+enter the following information regarding ICSRs, AERs, SSRs and RSI in SD_Safety Information Tracker: 
+• Identification number 
+• Date the information was identified/received at Medwork 
+• Information on at least one of the following: 
+o Suspect product and/or active substance 
+o Patient identifiers 
+o Primary source qualification 
+o Safety information description 
+5.2.7 Assessment of Safety Information 
+Within the timelines defined in section 5.7 and taking into consideration the results of the preliminary safety 
+information report evaluation (as per section 5.2.1), the Handler shall appropriately assess all safety 
+information as per sections 5.2.7.1-5.2.7.9, in cooperation with a Medical Advisor, as appropriate and/or 
+necessary. The assessment shall be documented in SD_Safety Information Evaluation Form and be registered 
+in SD_Safety Information Tracker.  
+In case a report is characterised as “No case” following its registration, the report shall be nullified as per 
+section 5.8. 
+The assessments to be performed by Medwork depend on the terms described in any applicable safety data 
+exchange agreement (SDEA) between Medwork, the client and/or its contractual partners, as presented in 
+SD_Safety Information Exchange Requirements Tracker. 
+5.2.7.1 Validity Assessment 
+The Handler shall assess all ICSRs, AERs and SSRs for validity.  
+ICSRs, AERs and SSRs shall be considered as valid when the following information is available (minimum 
+criteria): 
+1. one or more identifiable reporters 
+2. one single identifiable patient, characterised by at least one of the following qualifying descriptors: 
+initials, medical record number, date of birth, age, age group, gestation period or gender 
+3. at least one medicinal product/active substance of interest to the client 
+4. at least one or more suspected adverse reactions, adverse events or special situations for ICSRs, AERs 
+and SSRs, respectively. 
+In case information on at least one of the first 3 above-mentioned criteria is not available, the ICSR/AER/SSR 
+shall be considered non-valid. 
+In case information on the fourth above-mentioned criterion is not available, the report shall be considered a 
+non-valid ICSR.   
+Guidance provided within Guideline on good pharmacovigilance practices (GVP) Module VI – Collection, 
+management and submission of reports of suspected adverse reactions to medicinal products shall always be 
+taken into consideration. 
+RSI shall not be assessed for validity. 
+5.2.7.2 Ownership Assessment 
+For valid/non-valid ICSRs, AERs and SSRs, the Handler shall assess whether the ownership of the 
+suspect/interacting product by the client concerned can be excluded on the basis of any of the following 
+criteria (taking also into consideration the information provided by the client): 
+• medicinal product name 
+• active substance name 
+• pharmaceutical form 
+• batch number 
+• route of administration 
+• primary source country or country of origin 
+• marketing status of the client’s product potentially concerned. 
+When available, the strength of the suspect/interacting product shall also be taken into consideration during 
+ownership assessment. 
+Ownership assessment for ICSRs -PV obligation reports downloaded from EudraVigilance shall be performed 
+as per SOP-PV-07_Downloading ICSRs – PV Obligation Reports (L2A) from EudraVigilance. 
+Ownership assessment shall not be performed for RSI. 
+5.2.7.3 MedDRA Coding 
+The reported adverse reaction, adverse event and special situation terms of all valid and non-valid ICSRs, AERs 
+and SSRs shall be coded by appropriately trained personnel, in consultation with a Medical Advisor as 
+necessary, as per the Medical Dictionary for Regulatory Activities (MedDRA) and in accordance with the 
+current MedDRA MSSO’s “MedDRA Term Selection: Points to Consider” and its Companion Document.   
+For reports to be submitted to the competent authorities, MedDRA coding shall also be performed for all other 
+relevant information to be provided to the competent authorities in a structured manner. This shall only be 
+documented in the report to be submitted to the competent authorities (as per section 5.3). 
+In all cases, the MedDRA Lowest Level Term (LLT) as per the current MedDRA version shall be used. 
+MedDRA shall be accessed either via EudraVigilance or via the MedDRA desktop browser. For the latter, the 
+Safety Information Process Leader shall ensure that the current MedDRA version is always available for use, 
+in accordance with MedDRA Best Practices MSSO’s Recommendations for Implementation and Use of MedDRA 
+(Single Case Reporting Using Semi-Annual Version Control).  
+MedDRA coding for RSI shall only be performed on a case-by-case basis, when possible, as applicable. 
+5.2.7.4 Seriousness Assessment 
+The Handler, in consultation with a Medical Advisor as necessary, shall assess the seriousness of each adverse 
+reaction/adverse event/special situation term reported within a valid/non-valid ICSR, AER and SSR. 
+Adverse reaction and adverse event terms shall be assessed as per the applicable legal/regulatory 
+requirements. The current important medical event (IME) list based on MedDRA shall be taken into 
+consideration.  
+Special situation terms should in principle be considered non-serious. However, the following exceptions 
+apply: 
+• Special situation terms included in the IME list shall always be considered serious 
+• Suspected transmission of an infectious agent via a medicinal product shall always be considered 
+serious. 
+• Seriousness of lack of therapeutic efficacy shall be assessed on a case-by-case basis. 
+Adverse reaction, adverse event and special situation terms and other information reported within RSI shall 
+only be assessed for seriousness on a case-by-case basis. 
+On report level, any report shall be considered as serious if at least one of the adverse reaction/adverse 
+event/special situation terms or other information reported has been assessed as serious. 
+5.2.7.5 Expectedness/Listedness Assessment 
+The Handler, in consultation with a Medical Advisor as necessary, shall assess for expectedness and/or 
+listedness each adverse reaction/adverse event/special situation term reported within a valid/non-valid 
+ICSR/AER/SSR and RSI. Expectedness/Listedness assessment shall be performed only for MedDRA coded 
+terms.  
+Expectedness/Listedness assessment shall be performed using the MedDRA Preferred Term (PT) 
+corresponding to the selected MedDRA Lowest Level Term (LLT) as per the current MedDRA version. 
+Expectedness shall be assessed based on the information included in the latest version of the applicable 
+summary of product characteristics (SmPC) of the suspect medicinal product and listedness shall be assessed 
+based on the company core safety information (CCSI), as provided by the respective client. When the severity, 
+specificity, outcome or duration of a reported adverse event/adverse reaction is inconsistent with the 
+information included in the SmPC/CCSI of the suspect medicinal product, it shall be considered as 
+unexpected/unlisted. Similarly, when the diagnosis of a medical condition is reported and only the 
+symptoms/signs are included in the SmPC, the diagnosis shall be considered as unexpected/unlisted.  
+Special situations terms should in principle and by convention be considered unexpected/unlisted. However, 
+in specific situations these may be assessed as expected/listed (e.g. in some cases of lack of efficacy), if so 
+evaluated by an appropriately qualified person.  
+5.2.7.6 Causality Assessment 
+Adverse reaction, adverse event and special situation terms reported within a valid/non-valid ICSR, AER and 
+SSR shall be assessed for causality by a Medical Advisor.  
+Adverse reactions/events shall be assessed as either having or not having a “reasonable possibility” of being 
+related to the suspect/interacting product/active substance (EU method of assessment, result of assessment 
+“reasonable possibility” or “no reasonable possibility”). When causality assessment cannot be performed due 
+to limited/missing information, this shall be documented (“Unassessable”). 
+Causality shall in principle be assessed as “Not applicable” for special situations with the exception of reports 
+of lack of therapeutic efficacy, for which causality assessment shall be performed as above.  
+Causality assessment for adverse reaction, adverse event and special situation terms and other information 
+reported within RSI shall only be performed on a case-by-case basis by a Medical Advisor, as applicable. 
+5.2.7.7 Medical Assessment 
+A medical assessment may be provided by a Medical Advisor for any type of safety information (i.e. ICSRs, 
+AERs, SSR, RSI), if deemed necessary. 
+5.2.7.8 Assessment of Competent Authorities Submission Requirement 
+The Handler shall assess whether there is a requirement to submit the safety information to the relevant 
+competent authorities. The country of origin of the report, the country of occurrence, the applicable 
+legal/regulatory requirements (including local national requirements) and any special reporting requirements 
+(e.g. requests from the competent authorities for expedited reporting of special situations without adverse 
+reactions, conditions of the marketing authorisation or stipulated in the risk management plan of the relevant 
+product of the client) shall always be taken into consideration.  
+As a general rule, only valid ICSRs require submission to the competent authorities (as opposed to non-valid 
+ICSRs, valid/non-valid AERs/SSRs and RSI). Particular attention and clinical judgement shall always be applied 
+when considering if submission of SSRs of lack of therapeutic efficacy to the competent authorities is required. 
+Relevant columns/cells of SD_Safety Report Tracker (i.e. “Report Seriousness”, “Day 0 for submission”) in 
+association with cases requiring submission to competent authorities shall be checked on a daily basis under 
+the responsibility of the Safety Information Process Leader, in order to ensure the correct completion of the 
+corresponding information. 
+5.2.7.9 Assessment for Potential Signal Detection 
+Adverse reaction, adverse event, special situation terms and other information reported within a valid/non-
+valid ICSR, AER, SSR and RSI shall be evaluated by a Medical Advisor for potential detection of safety signals 
+(including detection of signal specific to a particular population, e.g. paediatric, elderly).  
+In case a signal is detected, the Medical Advisor shall forward the available information to the Signal 
+Management Process Leader within 1 working day via email, for further handling as per SOP-PV-11_Signal 
+Management. 
+5.3 Report Preparation 
+The Handler shall prepare a report for all valid ICSRs and SSRs requiring submission to the competent 
+authorities. Specifically for reports to be submitted to the EudraVigilance, an rtf file shall be created via the 
+EudraVigilance WEB reporting application (EVWEB).  
+A report may also be prepared for the purposes of exchange of safety information with a client or a client’s 
+contractual partner in accordance with an applicable SDEA, or when specifically requested by the respective 
+client or contractual partner. 
+No report shall be prepared for all other types of safety information reports. 
+5.3.1 Case Narrative and Sender’s Comments 
+A narrative shall be compiled for: 
+• all serious safety information reports for which a report shall be prepared as per section 5.3 
+• non-serious literature safety information reports for which a report shall be prepared as per section 
+5.3. 
+• all safety information reports (serious and non-serious) for which a report shall be prepared for the 
+purposes of exchange of safety information with the client or a contractual partner as per section 
+5.3    
+The case narrative shall provide only information that is relevant and contributes to the understanding and 
+evaluation of the respective case. The available information shall be presented in a logical time sequence, in 
+the chronology of the patient’s experience and not in the chronology in which the information was received. 
+Abbreviations and acronyms should be avoided (except for those referring to laboratory parameters and 
+units). Key information from supplementary records shall be included in the case narrative and their 
+availability shall be mentioned.  
+In case of follow-up reports, all new relevant information shall be clearly presented in a separate paragraph 
+(and not as part of the initial or previous follow-up narrative), entitled “Follow-Up X: <Date>”, where X stands 
+for the sequential number of the follow-up (1, 2 etc.) and <Date> is the date that follow-up information was 
+received. 
+The medical assessment, as well as the causality, seriousness and expectedness/listedness assessment of the 
+case and reported terms shall be clearly stated in the “Sender’s comment”. 
+Guidance provided within Guideline on good pharmacovigilance practices (GVP) Module VI – Collection, 
+management and submission of reports of suspected adverse reactions to medicinal products shall always be 
+taken into consideration. 
+5.3.2 Quality Check and Medical Evaluation 
+Each completed report prepared as per section 5.3 shall be quality-checked prior to its finalisation. Specifically 
+for cases to be submitted to EudraVigilance, the rtf file shall be exported prior to submission and be quality-
+checked. 
+The completeness and accuracy of the report shall be checked taking into account the source document(s). In 
+case of follow-up, the quality check of the report shall be performed only for the new information included. 
+A SIA (preferably other than the Handler) shall verify that all relevant information and assessments are 
+appropriately reflected in the report, make any necessary corrections and notify the Handler upon completion 
+of the quality check. The relevant row of SD_Safety Information Tracker shall also be quality checked. 
+A Medical Advisor shall evaluate the report from a medical point of view, in order to verify that the information 
+contained is logical and coherent, reflects the relevant patient history and enables full comprehension of the 
+clinical course of the reported adverse reactions/events/special situations.  
+The quality check and medical evaluation shall be documented on the report, which shall be signed by the 
+reviewers and the Handler. 
+5.4 Follow-Up of Safety Information 
+Follow-up attempts shall be performed as follows: 
+Type of report Reason Number 
+of 
+attempts 
+
+Frequency 
+
+Valid/non-valid ICSRs/AERs/SSRs 
+identified in the context of Local 
+Medical Literature Monitoring (L-
+MLM)/Global Medical Literature 
+Monitoring via PubMed (G-MLM-
+PubMed) performed by Medwork 
+
+If necessary in order to collect 
+information relevant for the 
+assessment of ownership of the 
+suspect/interacting product by the 
+client concerned. 
+
+3 Weekly, starting immediately 
+upon receipt of the initial 
+information 
+
+Non-valid ICSRs/AERs/SSRs for 
+which ownership has not been 
+excluded 
+
+When information necessary for 
+the validation of an ICSR/AER/SSR 
+(as per section 5.2.7.1) is missing 
+
+3 Weekly, starting immediately 
+upon receipt of the initial 
+information 
+
+For valid ICSRs/AERs/SSRs for 
+which ownership has not been 
+excluded 
+
+When information on the age or 
+age group of the patient is missing  
+
+3 Weekly, starting immediately 
+upon receipt of the initial 
+information 
+
+For valid ICSRs/AERs/SSRs 
+associated with biological 
+medicinal products for which 
+ownership has not been excluded 
+
+When information on the name 
+and/or the batch number of the 
+product used is missing 
+
+3 Weekly, starting immediately 
+upon receipt of the initial 
+information 
+
+For valid reports (i.e. reported 
+within a valid ICSR/SSR) of 
+embryo or foetus exposure to 
+medicinal product/active 
+substance (due to maternal or 
+paternal exposure), for which 
+ownership has not been excluded 
+
+When information on the outcome 
+of the pregnancy is missing  
+
+3 Monthly, starting upon receipt 
+of the initial information or 
+starting 30 days following the 
+expected delivery date for 
+prospective pregnancy cases 
+
+For valid reports (i.e. reported 
+within a valid ICSR/SSR) of 
+embryo or foetus exposure to 
+medicinal product/active 
+substance (due to maternal or 
+paternal exposure), for which 
+ownership has not been excluded 
+
+When information on the 
+development of the child at the 
+age of one year is missing  
+(in cases where the child is under 
+one year but has been diagnosed 
+with a developmental disorder, the 
+information on the development of 
+the child is not considered missing) 
+
+3 Monthly, starting upon receipt 
+of the initial information or 
+starting 1 year following the 
+expected delivery date for 
+prospective pregnancy cases or 
+if the child is under one year 
+
+For valid reports (i.e. reported 
+within a valid ICSR/SSR) of 
+exposure to a medicinal 
+product/active substance via 
+breastfeeding/lactation, for which 
+ownership has not been excluded 
+
+When information on effects of 
+the exposure to the infant is 
+missing 
+
+3 Monthly, starting immediately 
+upon receipt of the initial 
+information 
+
+For valid ICSRs for which 
+ownership has not been excluded 
+
+When information on the outcome 
+of serious adverse reactions 
+reported is not provided 
+
+3 Monthly, starting immediately 
+upon receipt of the initial 
+information 
+Type of report Reason Number 
+of 
+attempts 
+
+Frequency 
+
+For valid ICSRs for which 
+ownership has not been excluded 
+
+When the outcome of the 
+reported serious adverse reactions 
+is “not resolved”  
+
+3 Monthly, starting immediately 
+upon receipt of the initial 
+information and until 
+resolution of the event or 
+stabilization of the patient’s 
+condition (i.e. on a case-by-
+case basis until it is considered 
+that no further valuable 
+information can be expected) 
+
+For valid ICSRs/AERs/SSRs for 
+which ownership has not been 
+excluded 
+
+When it is concluded that 
+additional information is needed 
+for adequately assessing a valid 
+report (e.g. information 
+concerning the outcome of the 
+case, information that may 
+influence the seriousness or 
+causality assessment of the event) 
+
+3 Weekly, starting upon 
+recognition of the relevant 
+need 
+
+All types of reports for which 
+ownership has not been excluded 
+
+When contradictory information 
+needs to be clarified 
+
+3 Weekly, starting upon 
+recognition of the relevant 
+need 
+
+For safety information originating 
+from organised data collection 
+systems (ODCS) 
+
+When any of the following 
+information is missing: 
+study/scheme number/code/short 
+name, identification code of the 
+ODCS participant, the reporter’s 
+seriousness assessment, the 
+reporter’s causality assessment 
+
+3 Weekly, starting immediately 
+upon receipt of the initial 
+information 
+
+All types of reports Following a request from the 
+competent authorities, the client 
+or a contractual partner concerned  
+
+3 Weekly, starting immediately 
+upon receipt of the relevant 
+request 
+
+All types of reports When further information is 
+needed in order to confirm or 
+refute potential duplicates 
+
+3 Weekly, starting immediately 
+upon identification of the 
+potential duplication 
+
+All types of reports In case of adverse events of special 
+interest for which targeted 
+questionnaires should be used, 
+when any of the required 
+information in missing. 
+
+3 Weekly, starting immediately 
+upon receipt of the initial 
+information 
+
+ 
+
+For the purpose of ownership exclusion for valid/non-valid ICSRs, AERs and SSRs identified based on abstracts 
+during global medical literature monitoring via PubMed (G-MLM-PubMed), a simple internet search may be 
+performed by the Handler in order to retrieve and review the full article. If the full text is retrieved, the Handler 
+shall proceed as per SOP-PV-04_Collection of Safety Information irrespective of whether the full text includes 
+information useful for the ownership exclusion or not. 
+WI-PV-03_Information to be Requested during the Collection of Safety Information shall always be consulted 
+when performing follow-up. 
+In case of consumer reports, if the information is incomplete, it shall be attempted to obtain the consumer’s 
+consent for contacting a nominated healthcare professional in order to obtain further information. If the 
+consumer refuses to provide permission for a healthcare professional to be contacted or if the healthcare 
+professional is unreachable/unwilling to provide information, this shall be documented and the report shall 
+be followed-up via the primary reporter (i.e. the consumer), as appropriate. 
+Τhe reporter may be contacted directly or through the client, as per the contractual agreement and/or other 
+documented communication with the client concerned. All follow-up attempts (both successful and 
+unsuccessful) and the collected information shall be appropriately documented.  
+When the reporter states that no further information is available, no additional follow-up attempts shall be 
+performed unless clarification is needed. 
+Information provided by the reporter regarding his/her availability shall always be taken into consideration 
+during the follow-up process.  
+In case of written attempts for follow-up, the report shall be considered lost-to-follow-up if no information is 
+received within 4 weeks from the last follow-up attempt. 
+ICSRs downloaded via the EudraVigilance EVWEB ICSR download functionality shall not be routinely followed 
+up. However, when an ICSR is considered of particular interest, a follow-up request may be addressed to the 
+sender organisation of the ICSR. 
+Reports of RSI may be followed up on a case-by-case basis, depending on the nature of reported information. 
+Information regarding all reports requiring follow-up shall be tracked using SD_Safety Report Follow-up 
+Tracker. Follow-up shall be performed by the respective Handler. During the absence of the Handler, follow-
+up attempts may also be performed by other SIA. The SI Process Leader shall ensure that the SD_Safety Report 
+Follow-up Tracker is checked on a weekly basis for the identification of pending follow-ups. 
+Follow-up information shall be handled taking into account WI-PV-11_Actions Following the Receipt of Follow-
+Up Information.  
+5.5 Submission to the Competent Authorities 
+When Medwork is responsible for the submission of safety information reports to the competent authorities, 
+this shall be performed in accordance with the applicable legal/regulatory requirements, as decided as per 
+section 5.2.7.8. The Handler shall also consult the SD_Safety Information Exchange Requirements Tracker to 
+identify the requirement to await and take into consideration a contractual partner’s assessment/feedback, 
+prior to proceeding with the relevant submission. 
+When Medwork’s client is the Marketing Authorisation Holder for the medicinal product/active substance 
+concerned, but the responsibility for performing the submission of safety information reports to the 
+competent authorities has been assumed by a contractual partner of the client, Medwork shall be responsible 
+for monitoring the submission. In this case, the contractual partner shall be requested to inform Medwork 
+regarding the successful submission of the report to the competent authorities. If no such notification has 
+been received until 1 working day prior to the legal/regulatory submission deadline, follow-up with the 
+contractual partner shall be performed.  
+Submissions to EudraVigilance shall be performed via the WEB reporting application (EVWEB) taking into 
+consideration the EudraVigilance – EVWEB User Manual. The element “Batch number [N.1.2]” shall be 
+completed as follows: 
+• For initial reports: <ID number>_<ddmmmyy> 
+• For follow-up/amendment: <ID number>_<FUX/Amendment X>_ddmmmyy 
+where: 
+• ID number is the identification number assigned as per 5.2.5 
+• X is the follow-up/amendment number and 
+• ddmmmyy is the date of submission of the safety report (e.g. 28Mar22). 
+The clock for reporting (Day 0) shall start as soon as information containing the minimum criteria for reporting 
+has been brought to the attention of a client, a client’s contractual partner or a Medwork associate, whoever 
+received the information first, irrespective of whether the information is received during a weekend or public 
+holiday.  
+In particular for cases identified within Medwork’s L-MLM service, the regulatory time clock for reporting (Day 
+0) shall start as soon as sufficient information to determine that the minimum criteria for a valid ICSR reporting 
+are met, is identified (i.e. on the date of identification of the safety information containing the minimum 
+criteria).  
+For cases identified within Medwork’s G-MLM service, and specifically for cases identified via PubMed 
+screening, the regulatory time clock for reporting (Day 0) shall start on the date of receipt of the PubMed 
+search results.  
+For cases identified via screening of the results of the medical literature monitoring (MLM) service performed 
+by the European Medicines Agency (EMA) (EMA-MLM), when there is a requirement to submit such cases, the 
+regulatory time clock for reporting (Day 0) shall start on the date of transmission of an ICSR by the MLM Service 
+to EudraVigilance.When a report becomes valid following the receipt of additional information, the day the 
+validating information became available shall be considered the Day 0 for the valid report. 
+5.6 Reporting to the Client/Contractual Partner 
+The reporting of safety information reports to the client or the contractual partners of a client shall be 
+performed in accordance with the applicable SDEA. The modalities for the exchange of safety information with 
+the clients and their contractual partners is presented in SD_Safety Information Exchange Requirements 
+Tracker. 
+Every effort shall be made by the Handler to ensure safe receipt of reports by the receiving organization (client 
+or contractual partner). Acknowledgement of receipt by the receiving party shall always be requested when 
+forwarding the report. If no acknowledgement of receipt has been received within the timeline stipulated in 
+the applicable SDEA, or within 1 working day in case no such timeline is defined in the SDEA, the Handler shall 
+send a reminder email to the receiving party on the next working day. Two further attempts via email with a 
+daily frequency shall be made in order to obtain a confirmation of receipt. If all attempts are unsuccessful, the 
+issue shall be escalated to the Safety Information (SI) Process Leader and shall be handled on a case-by-case 
+basis (e.g. telephone contact, reconciliation).  
+5.7 Completion of Safety Information Report Management 
+Τhe management of safety information reports (including submission of the report to the competent 
+authorities, as appropriate) shall be completed (report status set as “closed” in SD_Safety Report Tracker) 
+within the following timelines: 
+• For reports requiring submission to the competent authorities within 15 calendar days: Within 14 
+calendar days from Day 0 
+• For reports requiring submission to the competent authorities within 90 calendar days: Within 30 
+calendar days from Day 0 
+• For all other reports: Within 30 calendar days from the date the report was received at Medwork. 
+When feedback from a client/client’s contractual partner is required in order to complete the management of 
+a safety information report, the status of the report shall be set to “Awaiting external input”. In this case the 
+above timelines shall not apply. 
+5.8 Nullification of Safety Information Reports 
+Nullification of safety information reports shall be performed as per the applicable legal/regulatory 
+requirements and, in case of duplicate reports as per section 5.2.4 or in case of reports characterised as “No 
+case”, following their registration as per section 5.2.7. All nullified reports shall remain in SD_Safety 
+Information Tracker for auditing purposes, with a comment regarding the reason and date of nullification.  
+5.9 Data Privacy 
+The personal data of reporters and patients shall be handled as per WI-PV-01_Informing Consumers and 
+Healthcare Professionals and Handling Personal Data in the Context of Safety Report Management. 
+5.10 Records 
+5.10.1 General Records 
+The following shall be maintained only in electronic form: 
+• SD_Safety Information Exchange Requirements Tracker (continuously updated/collectively for all 
+clients concerned) 
+• SD_Safety Report Tracker (continuously updated/collectively for all clients concerned) 
+• SD_Safety Information Tracker (continuously updated/per client) 
+• SD_Safety Report Follow-Up Tracker (continuously updated/collectively for all clients concerned) 
+5.10.2 Records per Safety Report 
+Each Handler shall ensure that documentation related to the management of safety reports is appropriately 
+filed per client and per safety report. Hardcopy documentation of all safety reports shall be filed in the order 
+they are registered in SD_Safety Report Tracker.  
+At least the following shall be maintained: 
+• Source documents (e.g. contact forms, correspondence, literature articles/abstracts, rtf files 
+downloaded from EudraVigilance) 
+• (if applicable) Emails received at Medwork’s dedicated mailbox regarding safety reports 
+• SD_Safety Information Evaluation Form 
+• (if applicable) rtf file signed following quality check and medical evaluation as appropriate 
+• (if applicable) Documentation of follow-up attempts 
+• (if applicable) Documentation of the submission of reports to the competent authorities 
+6 DEFINITIONS 
+Associate: Person appointed by or contractually related with Medwork, who operates under Medwork’s 
+quality management system. This includes, without limitation, employees and contracted associates (including 
+in-sourced personnel, freelancers and trainees).  
+Adverse event report: Report of one or several adverse events that occur in a single patient administered a 
+medicinal product/active substance at a specific point of time. When one or several suspected adverse 
+reactions to the medicinal product/active substance or special situation(s) also occur in the patient, the report 
+shall be considered an ICSR or a special situation report, respectively. 
+Digital media: Electronic media including but not limited to the following: Website, webpage, blog, vlog, social 
+network, internet forum, chat room, health portal.  
+Falsified medicinal products: Any medicinal product with a false representation of: 
+(a) its identity, including its packaging and labelling, its name or its composition as regards any of the 
+ingredients including excipients and the strength of those ingredients; 
+(b) its source, including its manufacturer, its country of manufacturing, its country of origin or its marketing 
+authorisation holder;  
+This definition does not include unintentional quality defects and is without prejudice to infringements of 
+intellectual property rights.  
+Handler: A SIA who is responsible for ensuring that a safety information report is appropriately handled until 
+completion. 
+Important non-clinical safety findings include but are not limited to the following:  
+i. toxicity (key issues identified from acute or repeat-dose toxicity, reproductive/developmental toxicity, 
+genotoxicity, carcinogenicity);  
+ii. safety pharmacology (e.g. cardiovascular system, including QT interval prolongation, nervous system); 
+iii. other toxicity-related information or data 
+Initial Receipt Date: The date a client/a client’s contractual partner or the first Medwork associate 
+receives/identifies the safety information (whichever is earlier). Correspondence related to safety information 
+does not have to be opened/read (for emails/letters/faxes), or listened to (for telephone messages on the 
+answering machine) to be considered as received. 
+Medical Information Enquiry: Enquiries from healthcare professionals, the general public or client’s personnel 
+for information regarding the client’s medicinal products. 
+Organised data collection systems: Sources of solicited reports which include clinical trials, registries, post-
+authorisation named-patient use programmes, other patient support and disease management programmes, 
+surveys of patients or healthcare providers or information gathering on efficacy or patient compliance. 
+Post-authorisation study: Organised data collection system which does not fall under the scope of Directive 
+2001/20/EC. Post authorisation studies include non-interventional post authorisation studies, registries, post-
+approval named patient use programmes or other patient support and disease management programmes, 
+surveys on patients or health care providers, compassionate use and information gathering on efficacy or 
+patient compliance.  
+Process: An activity area that is uniquely defined (e.g. management of non-conformities, training, global MLM, 
+local MLM, safety information handling, PSUR writing/submission, XEVMPD-related tasks). 
+Process Leader: Associate appointed as the expert for a process 
+Process Owner: Associate specialised in a specific process and appointed as responsible for performing this 
+process. Multiple process owners may be appointed for the same process.  
+Product Quality Defect: Attributes of a medicinal product or component which may affect the quality, safety 
+and/or efficacy of the product, and/or which are not in line with the marketing authorisation. 
+Depending on their potential risk to public health and the necessity/urgency for a recall, product quality 
+defects are classified by the European Medicines Agency (EMA) as follows: 
+i. Class I: Defects which are potentially life-threatening or could cause a serious risk to health; 
+ii. Class II: Defects which could cause illness or mistreatment, but are not Class I. A rapid alert notification 
+should be sent to all contacts of the rapid alert notification list as it might be difficult to know where a 
+batch has been distributed. If the product distribution is known, the notification should be only sent to 
+the contacts concerned; 
+iii. Class III: Defects which may not pose a significant hazard to health, but withdrawal may have been 
+initiated for other reasons. If deemed relevant by the issuing authority, the rapid alert system may be 
+used.  
+Relevant Safety Information: Any information that falls into one of the following: 
+i. Safety information (adverse reactions and information on special situations – excluding off-label use) 
+included in literature sources presenting the results from interventional clinical trials  
+ii. Safety information (adverse reactions and information on special situations) presented in the literature 
+which is based on an analysis from a competent authority database within the EU 
+iii. Safety information (adverse reactions and information on special situations) included in literature 
+sources referring to data from publicly available databases (e.g. poison control centres) and where the 
+cases are presented in aggregate tables or line listings 
+iv. Safety information (adverse reactions and information on special situations) included in literature 
+sources presenting the results from post-authorisation studies with a design based on primary data 
+collection where individual patients cannot be identified 
+v. Safety information (adverse reactions and information on special situations) included in literature 
+sources presenting the results from post-authorisation studies with a design based on secondary use of 
+data, meta-analyses or literature reviews  
+vi. Information included in literature sources describing suspected adverse reactions (or special situations) 
+in a group of patients with a designated medicinal product and the patients cannot be identified 
+individually for creating valid ICSRs/special situation reports (e.g. percentage of patients/number of 
+patients without identifiable patients – aggregated data)  
+vii. Important non-clinical safety findings (see definition) 
+viii. Any other information on the safety of a product/active substance that could impact on the risk-benefit 
+balance of the medicinal product and/or on patients’ or public health 
+Safety Information (in the context of this SOP): Adverse events, adverse drug reactions, special situations and 
+relevant safety information 
+Safety Information Administrative Assistant: Appropriately trained Administrative Assistant or 
+Pharmacovigilance Officer involved in the process of safety information management in order to provide 
+relevant administrative support, as necessary 
+Safety Information Reports (in the context of this SOP): Adverse event reports, individual case safety reports (ICSR), 
+special situation reports (SSR) and relevant safety information (RSI) 
+Special Situations:  
+i. Embryo or foetus exposure to medicinal product/active substance (due to maternal or paternal 
+exposure) 
+ii. Exposure to a medicinal product/active substance via breastfeeding/lactation 
+iii. Overdose 
+iv. Abuse 
+v. Misuse 
+vi. Medication error - actual, intercepted or potential 
+vii. Occupational exposure 
+viii. Lack of therapeutic efficacy 
+ix. Off-label use (for literature: only when highlighted by the authors) 
+x. Suspected transmission of an infectious agent via a medicinal product 
+xi. Drug-drug/drug-food interaction 
+xii. Non-compliance to treatment (for literature: only when highlighted by the authors) 
+xiii. Unexpected beneficial effect (for literature: only when highlighted by the authors) 
+xiv. Falsified medicinal product (to be recorded as a special situation only when associated with other safety 
+information – adverse reaction or different special situation)  
+Special Situation Report: Report of one or several special situations presenting/occurring in association to a 
+medicinal product/active substance in a single patient at a specific point of time. When one or several 
+suspected adverse reactions to the medicinal product/active substance also occur in the patient the report 
+shall be considered an ICSR. 
+Working Day: Any day excluding weekends and public/bank holidays. 
+Additional terms used in this SOP shall be interpreted as per the definitions of the current version of the 
+“Guideline on good pharmacovigilance practices (GVP), Annex I – Definitions” and of the “Guideline on good 
+pharmacovigilance practices (GVP), Module VI – Collection, management and submission of suspected adverse 
+reactions to medicinal products”. 
+7 ABBREVIATIONS & ACRONYMS 
+AER: Adverse Event Report 
+CCSI: Company Core Safety Information 
+EMA: European Medicines Agency 
+EVWEB: EudraVigilance Web Reporting Application 
+G-MLM: Global Medical Literature Monitoring 
+ICSR: Individual Case Safety Report  
+IME: Important Medical Event 
+LLT: Lowest Level Term 
+L-MLM: Local Medical Literature Monitoring 
+MLM: Medical Literature Monitoring 
+MedDRA: Medical Dictionary for Regulatory Activities 
+ODCS: Organised Data Collection System 
+PT: Preferred Term 
+PV: Pharmacovigilance 
+RSI: Relevant Safety Information 
+SDEA: Safety Data Exchange Agreement 
+SIA: Safety Information Associate 
+SIAdm: Safety Information Administrative Assistant 
+SmPC: Summary of Product Characteristics 
+SOP: Standard Operating Procedure 
+SSR: Special Situation Report 
+WI: Work Instruction 
+8 SUPPORTING DOCUMENTS 
+Supporting Document Use 
+SD_MIE, PQD, FMP Reports Tracker Registering medical information enquiries (MIE), product 
+quality defects (PQD) and falsified medicinal product (FMP) 
+reports received at Medwork directly from the reporter in the 
+process of the collection of safety information 
+SD_Safety Information Evaluation Form Documenting the assessment of safety information 
+SD_Safety Report Tracker Tracking safety information reports to be handled by 
+Medwork and assigning them to the Handlers 
+SD_Safety Information Tracker Tracking safety information received per client 
+SD_Safety Report Follow-Up Tracker Tracking the follow-up status of safety information reports 
+SD_Safety Information Exchange 
+Requirements Tracker 
+
+ 
+
+ 
+
+Index of the provisions for the management of safety 
+information, including exchange requirements deriving from 
+safety data exchange agreements between Medwork, the 
+client and/or the client’s contractual partners 
+
+ 
+
+
+9 REFERENCES 
+• Commission Implementing Regulation (EU) No 520/2012 
+• Directive 2001/20/EC 
+• Clinical Trials Regulation (EU) No 536/2014 
+• Guideline on good pharmacovigilance practices (GPV), Annex I – Definitions 
+• Guideline on good pharmacovigilance practices (GPV), Module VI – Collection, management and 
+submission of reports of suspected adverse reactions to medicinal products 
+• Guideline on good pharmacovigilance practices (GPV), Module VI Addendum I – Duplicate 
+management of suspected adverse reaction reports 
+• Guideline on good pharmacovigilance practices (GPV), Module IX – Signal management 
+• EMA Coordination of Pharmacovigilance Inspections – Human Pharmacovigilance inspections: 
+questions and answers – “What is the day zero for ICSRs described in the medical literature” (March 
+2024) 
+• MedDRA Term Selection: Points to Consider (current version) 
+• MedDRA Term Selection: Points to Consider Companion Document (current version) 
+• MedDRA Best Practices MSSO’s Recommendations for Implementation and Use of MedDRA 
+• EudraVigilance – EVWEB User Manual 
+• SOP-MI-01_Medical Information Enquiries 
+• SOP-PV-04_Collection of Safety Information 
+• SOP-PV-06_Management of Safety Information in SafetyEasyTM 
+• SOP-PV-07_Downloading ICSRs – PV Obligation Reports (L2A) from EudraVigilance 
+• SOP-PV-11_Signal Management 
+• WI-PV-01_Informing Consumers and Healthcare Professionals and Handling Personal Data in the 
+Context of Safety Report Management 
+• WI-PV-03_Information to be Requested during the Collection of Safety Information 
+• WI-PV-11_Follow-Up Information and Amendments: Actions to be performed 
+ 
+
+10 DOCUMENT HISTORY 
+Version Effective Date Changes from the previous version 
+5.0 12/07/2024 1. Minor wording changes throughout the document 
+2. Section 5.2.1 “Preliminary Safety Information Report Evaluation”: Clarification added on the 
+requirement to perform preliminary evaluation both when Medwork is responsible for the 
+submission but also when Medwork is only responsible for monitoring the submission of safety 
+information reports 
+3. Section 5.2.5 “Identification Number”: Clarification added on the country code component of the 
+identification number 
+4. Section 5.2.7.8 “Assessment of Competent Authorities Submission Requirement”: Addition of the 
+requirement for relevant columns/cells of SD_Safety Report Tracker (i.e. “Report Seriousness”, 
+“Day 0 for submission”), in association with cases requiring submission to competent authorities, 
+to be checked daily under the responsibility of the SI Process Leader 
+5. Section 5.3.2 “Quality Check and Medical Evaluation” (renamed from “Report Quality Check and 
+Medical Evaluation”): Addition of the requirement to also quality check the information entered 
+in the row of SD_Safety Information Tracker corresponding to the safety information report 
+quality checked  
+6. Section 5.4 “Follow-up of Safety Information”: Inclusion of reference to the possibility for other 
+SIA to perform follow-up attempts in case of absence of the relevant Handler 
+7. Section 5.5 “Submission to the Competent Authorities”: 
+a. Addition of reference to the requirement for the Handler to consult the SD_Safety 
+Information Exchange Requirements Tracker to identify the requirement to await and take 
+into consideration a contractual partner’s assessment/feedback, prior to proceeding with 
+the relevant submission 
+b. Addition of the requirement for the Handler to request the confirmation of case submission 
+in cases where Medwork is responsible for monitoring the submission and to follow-up with 
+the partner responsible for the submission when relevant notification has not been received 
+until 1 working day prior to the legal/regulatory submission deadline 
+c. Addition of reference on day 0 for reporting cases identified within Medwork’s L-MLM 
+service as being the date of identification of the safety information containing the minimum 
+criteria (in accordance with EMA’s Human Pharmacovigilance inspections: questions and 
+answers – “What is the day zero for ICSRs described in the medical literature”, March 2024)  
+d. Addition of reference on day 0 for reporting cases identified within Medwork’s G-MLM 
+service (via PubMed Screening and via screening of the results of the MLM service 
+performed by the EMA) 
+8. Section 9 “References”: minor corrections and addition of references 
+9. Revised supporting documents: 
+a. SD_Safety Report Tracker 
+b. SD_Safety Information Tracker 
+c. SD_Safety Information Exchange Requirements Tracker 
+10. Unchanged supporting documents: 
+a. SD_MIE, PQD, FMP Reports Tracker 
+b. SD_Safety Information Evaluation Form 
+c. SD_Safety Report Follow-Up Tracker 
+4.0 28/04/2023 See the respective version 
+3.0 28/03/2022 See the respective version 
+2.0 10/04/2020 See the respective version 
+1.0 12/03/2019 First application 
+Together with SOP-PV-04_Collection of Safety Information, it replaced SOP-PV-2-11_Management of 
+Safety Information, which was thus cancelled upon issue of these SOPs.   
+
+11 APPENDICES 
+Not applicable 
+
+Official version in N:\Common\QMS Docs

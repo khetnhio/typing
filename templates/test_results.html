@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+
+{% block title %}Test Results - Detailed Analysis{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-10">
+        <!-- Header -->
+        <div class="text-center mb-4">
+            <h1 class="display-4 mb-3">Test Results</h1>
+            <p class="lead text-muted">Detailed analysis of your typing performance</p>
+        </div>
+
+        <!-- Take Another Test Button -->
+        <div class="text-center mb-4">
+            <a href="{{ url_for('index') }}" class="btn btn-primary">
+                <i class="fas fa-redo"></i> Take Another Test
+            </a>
+        </div>
+
+        <!-- Overall Statistics Cards -->
+        <div id="overallStats" class="row text-center mb-4">
+            <!-- Stats will be populated by JavaScript -->
+        </div>
+
+        <!-- Typing Speed Graph -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5 class="card-title mb-0">
+                    <i class="fas fa-chart-line"></i> Typing Speed Over Time
+                </h5>
+                <small class="text-muted">Muted points on the chart mark typing errors</small>
+            </div>
+            <div class="card-body">
+                <div class="chart-container">
+                    <canvas id="speedChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Error Analysis -->
+        <div id="errorAnalysis" class="card mb-4">
+            <div class="card-header">
+                <h5 class="card-title mb-0">
+                    <i class="fas fa-exclamation-triangle"></i> Error Analysis
+                </h5>
+            </div>
+            <div class="card-body">
+                <div id="errorContent">
+                    <!-- Error analysis will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Detailed Statistics -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5 class="card-title mb-0">
+                    <i class="fas fa-list"></i> Detailed Statistics
+                </h5>
+            </div>
+            <div class="card-body">
+                <div id="detailedStats" class="row">
+                    <!-- Detailed stats will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Debug Information -->
+        <div class="card mb-4" id="debugCard" style="display: none;">
+            <div class="card-header">
+                <h5 class="card-title mb-0">
+                    <i class="fas fa-bug"></i> Debug Information
+                </h5>
+                <small class="text-muted">Raw data used for calculations</small>
+            </div>
+            <div class="card-body">
+                <div id="debugContent">
+                    <!-- Debug content will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="text-center">
+            <a href="{{ url_for('stats') }}" class="btn btn-outline-secondary me-2">
+                <i class="fas fa-chart-bar"></i> View All Statistics
+            </a>
+            <button class="btn btn-outline-info" onclick="toggleDebugInfo()">
+                <i class="fas fa-bug"></i> Toggle Debug Info
+            </button>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="{{ url_for('static', filename='js/test-results.js') }}"></script>
+{% endblock %} 

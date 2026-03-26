@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+
+{% block title %}Typing Test - Real-time Practice{% endblock %}
+
+{% block content %}
+<div class="typing-page">
+        <!-- Header -->
+        <div class="typing-header text-center mb-4">
+            <p class="typing-hint site-muted mb-3">
+                Start typing to begin the test.
+            </p>
+            
+            <!-- Test Type Selector -->
+            <div class="test-type-selector">
+                <label for="testType" class="form-label test-type-label">mode</label>
+                <select id="testType" class="form-select test-type-select" onchange="changeTestType()">
+                    <option value="regular" {% if test_type == 'regular' %}selected{% endif %}>words</option>
+                    <option value="numbers" {% if test_type == 'numbers' %}selected{% endif %}>numbers</option>
+                    <option value="special_chars" {% if test_type == 'special_chars' %}selected{% endif %}>symbols</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Word Display Area -->
+        <div class="word-display-container mb-4">
+            <div id="wordDisplay" class="word-display">
+                {% for word in words %}<span class="word" data-word-index="{{ loop.index0 }}">{% for char in word %}<span class="letter letter-pending" data-letter-index="{{ loop.index0 }}">{{ char }}</span>{% endfor %}</span>{% if not loop.last %} {% endif %}{% endfor %}
+            </div>
+        </div>
+
+        <!-- Hidden Typing Input -->
+        <input 
+            type="text" 
+            class="form-control typing-input" 
+            id="typingInput" 
+            style="position: absolute; left: -9999px; opacity: 0;"
+            autocomplete="off"
+            autocapitalize="off"
+            autocorrect="off"
+            spellcheck="false"
+        >
+
+        <!-- Live Statistics -->
+        <div id="liveStats" class="live-stats mb-4" style="display: none;">
+            <div class="row text-center">
+                <div class="col-6 col-md-3">
+                    <div class="stat-card">
+                        <div class="stat-value" id="liveTime">0.0s</div>
+                        <div class="stat-label">Time</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stat-card">
+                        <div class="stat-value" id="liveCPM">0</div>
+                        <div class="stat-label">CPM</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stat-card">
+                        <div class="stat-value" id="liveWPM">0</div>
+                        <div class="stat-label">WPM</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stat-card">
+                        <div class="stat-value" id="liveAccuracy">100%</div>
+                        <div class="stat-label">Accuracy</div>
+                    </div>
+                </div>
+            </div>
+            <div class="progress mt-3" style="height: 10px;">
+                <div id="progressBar" class="progress-bar bg-success" role="progressbar" style="width: 0%"></div>
+            </div>
+            <div class="text-center mt-2">
+                <small class="text-muted">
+                    <span id="wordsProgress">0/{{ words|length }}</span> words completed
+                </small>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="typing-actions text-center">
+            <button type="button" class="btn btn-site btn-site-ghost me-2" onclick="startNewTest()">
+                <i class="fas fa-redo"></i> new test
+            </button>
+            <a href="{{ url_for('stats') }}" class="btn btn-site btn-site-ghost">
+                <i class="fas fa-chart-bar"></i> statistics
+            </a>
+        </div>
+</div>
+
+<!-- Data for JavaScript -->
+<script>
+    window.typingTestData = {
+        phrase: {{ phrase|tojson }},
+        words: {{ words|tojson }},
+        testType: {{ test_type|tojson }}
+    };
+</script>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/typing-test.js') }}"></script>
+{% endblock %}

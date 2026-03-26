@@ -1,0 +1,368 @@
+{% extends "base.html" %}
+
+{% block title %}Python Quiz - Typing Test App{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="card shadow">
+            <div class="card-header bg-success text-white">
+                <h2 class="mb-0">
+                    <i class="fas fa-code"></i> Python Programming Quiz
+                </h2>
+                <p class="mb-0">Test your Python knowledge with interactive questions</p>
+            </div>
+            <div class="card-body">
+                <!-- Quiz start screen -->
+                <div id="quiz-start-screen" class="text-center py-5">
+                    <div class="mb-4">
+                        <i class="fas fa-python fa-5x text-success mb-3"></i>
+                        <h3 class="mb-3">Ready to Test Your Python Skills?</h3>
+                        <p class="lead text-muted mb-4">
+                            Challenge yourself with {{ questions|length }} carefully selected Python programming questions
+                        </p>
+                    </div>
+                    
+                    <div class="row mb-4">
+                        <div class="col-md-4">
+                            <div class="text-center p-3 border rounded">
+                                <i class="fas fa-list-ol fa-2x text-primary mb-2"></i>
+                                <h5>{{ questions|length }} Questions</h5>
+                                <small class="text-muted">Mixed difficulty levels</small>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="text-center p-3 border rounded">
+                                <i class="fas fa-lightbulb fa-2x text-warning mb-2"></i>
+                                <h5>Detailed Explanations</h5>
+                                <small class="text-muted">Learn from each answer</small>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="text-center p-3 border rounded">
+                                <i class="fas fa-chart-line fa-2x text-info mb-2"></i>
+                                <h5>Track Progress</h5>
+                                <small class="text-muted">See your performance</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    {% if quiz_history %}
+                    <div class="mb-4">
+                        <h6 class="text-muted">Recent Scores</h6>
+                        <div class="d-flex justify-content-center flex-wrap gap-2">
+                            {% for entry in quiz_history[-5:]|reverse %}
+                            <span class="badge bg-{{ 'success' if entry.percentage >= 70 else 'warning text-dark' if entry.percentage >= 50 else 'danger' }} fs-6">
+                                {{ entry.percentage }}%
+                                <small class="d-block fw-normal">{{ entry.date }}</small>
+                            </span>
+                            {% endfor %}
+                        </div>
+                    </div>
+                    {% endif %}
+                    
+                    <button id="start-quiz-btn" class="btn btn-success btn-lg px-5">
+                        <i class="fas fa-play"></i> Start Quiz
+                    </button>
+                </div>
+
+                <!-- Hidden questions data -->
+                <script type="text/javascript">
+                    window.QUIZ_QUESTIONS = {{ questions|tojson }};
+                </script>
+
+                <!-- Quiz container -->
+                <div id="quiz-container" class="d-none">
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h4 class="mb-0">Python Quiz - {{ questions|length }} Questions</h4>
+                            <small class="text-muted">
+                                Question <span id="current-question-num">1</span> of {{ questions|length }}
+                            </small>
+                        </div>
+                        <div class="progress mb-3" style="height: 8px;">
+                            <div class="progress-bar bg-success" role="progressbar" id="progress-bar" 
+                                 style="width: 0%" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="question-section">
+                        <div class="mb-4">
+                            <h5 id="question-text" class="fw-bold mb-3"></h5>
+                            <pre id="code-block" class="bg-light p-3 rounded d-none" style="font-family: 'Courier New', monospace; white-space: pre-wrap;"></pre>
+                        </div>
+                        <div id="options-container" class="mb-4"></div>
+                        <div id="explanation-section" class="alert alert-info d-none">
+                            <h6 class="fw-bold text-primary mb-2">
+                                <i class="fas fa-lightbulb"></i> Explanation:
+                            </h6>
+                            <p id="explanation-text" class="mb-0"></p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <small class="text-muted">
+                                Score: <span id="current-score">0</span>/<span id="questions-attempted">0</span>
+                            </small>
+                        </div>
+                        <div>
+                            <button id="submit-btn" class="btn btn-primary" disabled>
+                                <i class="fas fa-check"></i> Submit Answer
+                            </button>
+                            <button id="next-btn" class="btn btn-success d-none">
+                                <i class="fas fa-arrow-right"></i> <span id="next-btn-text">Next Question</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Final results -->
+                <div id="final-results-container" class="d-none text-center">
+                    <div class="mb-4">
+                        <h3 class="text-success mb-3">Quiz Complete! 🎉</h3>
+                        <div class="display-4 fw-bold text-primary mb-2" id="final-percentage"></div>
+                        <p class="h5 mb-2" id="final-feedback"></p>
+                        <p class="text-muted mb-4">
+                            You scored <span id="final-score"></span> out of <span id="final-total"></span> questions correctly!
+                        </p>
+                    </div>
+                    <div class="mb-4">
+                        <button id="restart-btn" class="btn btn-primary me-2">
+                            <i class="fas fa-redo"></i> Try Again
+                        </button>
+                        <a href="{{ url_for('index') }}" class="btn btn-secondary">
+                            <i class="fas fa-home"></i> Back to Typing Test
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    var QUESTIONS_DATA = window.QUIZ_QUESTIONS;
+    
+    if (!QUESTIONS_DATA || !Array.isArray(QUESTIONS_DATA) || QUESTIONS_DATA.length === 0) {
+        console.error('No quiz questions available');
+        return;
+    }
+    
+    var TOTAL_QUESTIONS = QUESTIONS_DATA.length;
+    var currentQuestion = 0;
+    var selectedAnswer = null;
+    var showResult = false;
+    var score = 0;
+    var quizCompleted = false;
+    var answersLog = [];
+    
+    var quizStartScreen = document.getElementById('quiz-start-screen');
+    var startQuizBtn = document.getElementById('start-quiz-btn');
+    var quizContainer = document.getElementById('quiz-container');
+    var currentQuestionNum = document.getElementById('current-question-num');
+    var progressBar = document.getElementById('progress-bar');
+    var questionText = document.getElementById('question-text');
+    var codeBlock = document.getElementById('code-block');
+    var optionsContainer = document.getElementById('options-container');
+    var explanationSection = document.getElementById('explanation-section');
+    var explanationText = document.getElementById('explanation-text');
+    var submitBtn = document.getElementById('submit-btn');
+    var nextBtn = document.getElementById('next-btn');
+    var nextBtnText = document.getElementById('next-btn-text');
+    var currentScoreSpan = document.getElementById('current-score');
+    var questionsAttemptedSpan = document.getElementById('questions-attempted');
+    var finalResultsContainer = document.getElementById('final-results-container');
+    var finalPercentage = document.getElementById('final-percentage');
+    var finalFeedback = document.getElementById('final-feedback');
+    var finalScore = document.getElementById('final-score');
+    var finalTotal = document.getElementById('final-total');
+    var restartBtn = document.getElementById('restart-btn');
+    
+    if (!startQuizBtn || !quizStartScreen || !quizContainer) {
+        console.error('Essential quiz DOM elements missing');
+        return;
+    }
+    
+    function startQuiz() {
+        quizStartScreen.classList.add('d-none');
+        quizContainer.classList.remove('d-none');
+        displayQuestion();
+    }
+    
+    function updateProgress() {
+        var progress = ((currentQuestion + 1) / TOTAL_QUESTIONS) * 100;
+        progressBar.style.width = progress + '%';
+        progressBar.setAttribute('aria-valuenow', progress);
+        currentQuestionNum.textContent = currentQuestion + 1;
+    }
+    
+    function displayQuestion() {
+        var question = QUESTIONS_DATA[currentQuestion];
+        var hasCode = question.question.includes('\n\n');
+        
+        if (hasCode) {
+            var parts = question.question.split('\n\n');
+            questionText.textContent = parts[0];
+            codeBlock.textContent = parts[1];
+            codeBlock.classList.remove('d-none');
+        } else {
+            questionText.textContent = question.question;
+            codeBlock.classList.add('d-none');
+        }
+        
+        optionsContainer.innerHTML = '';
+        question.options.forEach(function(option, index) {
+            var optionDiv = document.createElement('div');
+            optionDiv.className = 'mb-2';
+            
+            var button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'btn btn-outline-secondary w-100 text-start option-btn';
+            button.dataset.index = index;
+            
+            if (option.includes('\n') || option.match(/^\[.*\]$/)) {
+                var pre = document.createElement('pre');
+                pre.className = 'mb-0';
+                pre.style.fontFamily = '"Courier New", monospace';
+                pre.style.fontSize = '0.9em';
+                pre.style.whiteSpace = 'pre-wrap';
+                pre.textContent = option;
+                button.appendChild(pre);
+            } else {
+                button.textContent = option;
+            }
+            
+            button.addEventListener('click', function() { selectAnswer(index); });
+            optionDiv.appendChild(button);
+            optionsContainer.appendChild(optionDiv);
+        });
+        
+        selectedAnswer = null;
+        showResult = false;
+        explanationSection.classList.add('d-none');
+        submitBtn.disabled = true;
+        submitBtn.classList.remove('d-none');
+        nextBtn.classList.add('d-none');
+        
+        updateProgress();
+    }
+    
+    function selectAnswer(answerIndex) {
+        if (showResult) return;
+        selectedAnswer = answerIndex;
+        
+        var optionBtns = document.querySelectorAll('.option-btn');
+        optionBtns.forEach(function(btn, index) {
+            btn.classList.remove('btn-primary', 'btn-outline-secondary');
+            btn.classList.add(index === answerIndex ? 'btn-primary' : 'btn-outline-secondary');
+        });
+        
+        submitBtn.disabled = false;
+    }
+    
+    function submitAnswer() {
+        if (selectedAnswer === null) return;
+        showResult = true;
+        answersLog.push(selectedAnswer);
+        
+        var question = QUESTIONS_DATA[currentQuestion];
+        var isCorrect = selectedAnswer === question.correct;
+        if (isCorrect) score++;
+        
+        var optionBtns = document.querySelectorAll('.option-btn');
+        optionBtns.forEach(function(btn, index) {
+            btn.classList.remove('btn-primary', 'btn-outline-secondary');
+            btn.disabled = true;
+            
+            if (index === question.correct) {
+                btn.classList.add('btn-success');
+                var icon = document.createElement('i');
+                icon.className = 'fas fa-check float-end mt-1';
+                btn.appendChild(icon);
+            } else if (index === selectedAnswer && !isCorrect) {
+                btn.classList.add('btn-danger');
+                var icon2 = document.createElement('i');
+                icon2.className = 'fas fa-times float-end mt-1';
+                btn.appendChild(icon2);
+            } else {
+                btn.classList.add('btn-outline-secondary');
+            }
+        });
+        
+        explanationText.textContent = question.explanation;
+        explanationSection.classList.remove('d-none');
+        
+        questionsAttemptedSpan.textContent = currentQuestion + 1;
+        currentScoreSpan.textContent = score;
+        
+        submitBtn.classList.add('d-none');
+        nextBtn.classList.remove('d-none');
+        nextBtnText.textContent = currentQuestion < TOTAL_QUESTIONS - 1 ? 'Next Question' : 'Finish Quiz';
+    }
+    
+    function nextQuestion() {
+        if (currentQuestion < TOTAL_QUESTIONS - 1) {
+            currentQuestion++;
+            displayQuestion();
+        } else {
+            showFinalResults();
+        }
+    }
+    
+    function showFinalResults() {
+        quizCompleted = true;
+        var percentage = Math.round((score / TOTAL_QUESTIONS) * 100);
+        
+        var feedback;
+        if (percentage >= 90) feedback = "Outstanding! 🏆";
+        else if (percentage >= 70) feedback = "Great job! 🎯";
+        else if (percentage >= 50) feedback = "Good effort! 👍";
+        else feedback = "Keep practicing! 💪";
+        
+        finalPercentage.textContent = percentage + '%';
+        finalFeedback.textContent = feedback;
+        finalScore.textContent = score;
+        finalTotal.textContent = TOTAL_QUESTIONS;
+        
+        quizContainer.classList.add('d-none');
+        finalResultsContainer.classList.remove('d-none');
+        window.scrollTo(0, 0);
+
+        // Persist quiz results to server
+        fetch('/submit_quiz', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ questions: QUESTIONS_DATA, answers: answersLog })
+        }).catch(function(err) { console.error('Error saving quiz results:', err); });
+    }
+    
+    function restartQuiz() {
+        currentQuestion = 0;
+        selectedAnswer = null;
+        showResult = false;
+        score = 0;
+        quizCompleted = false;
+        answersLog = [];
+        currentScoreSpan.textContent = '0';
+        questionsAttemptedSpan.textContent = '0';
+        
+        finalResultsContainer.classList.add('d-none');
+        quizStartScreen.classList.remove('d-none');
+        window.scrollTo(0, 0);
+    }
+    
+    startQuizBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        startQuiz();
+    });
+    if (submitBtn) submitBtn.addEventListener('click', submitAnswer);
+    if (nextBtn) nextBtn.addEventListener('click', nextQuestion);
+    if (restartBtn) restartBtn.addEventListener('click', restartQuiz);
+});
+</script>
+{% endblock %}

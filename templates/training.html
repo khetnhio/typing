@@ -1,0 +1,200 @@
+{% extends "base.html" %}
+
+{% block title %}Typing Training - Progressive Practice{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-10">
+        <!-- Header -->
+        <div class="text-center mb-4">
+            <h1 class="display-4 mb-3">🎯 Typing Training</h1>
+            <p class="lead text-muted">
+                Progressive difficulty levels to improve your typing skills.
+            </p>
+            
+            <!-- Training Level Selector -->
+            <div class="test-type-selector mb-3">
+                <label for="trainingLevel" class="form-label fw-bold">Training Level:</label>
+                <select id="trainingLevel" class="form-select form-select-lg d-inline-block w-auto mx-auto" onchange="changeTrainingLevel()">
+                    {% for level_key in level_order %}
+                        {% set level_data = training_levels[level_key] %}
+                        <option value="{{ level_key }}" {% if level == level_key %}selected{% endif %}>
+                            {{ level_data.name }} - {{ level_data.description }}
+                        </option>
+                    {% endfor %}
+                </select>
+            </div>
+            
+            <!-- Level Description -->
+            <div class="alert alert-info mt-3">
+                <strong>{{ training_levels[level].name }}:</strong> {{ training_levels[level].description }}
+            </div>
+        </div>
+
+        <!-- Word Display Area -->
+        <div class="word-display-container mb-4">
+            <div id="wordDisplay" class="word-display p-4">
+                {% for word in words %}<span class="word" data-word-index="{{ loop.index0 }}">{% for char in word %}<span class="letter letter-pending" data-letter-index="{{ loop.index0 }}">{{ char }}</span>{% endfor %}</span>{% if not loop.last %} {% endif %}{% endfor %}
+            </div>
+        </div>
+
+        <!-- Hidden Typing Input -->
+        <input 
+            type="text" 
+            class="form-control typing-input" 
+            id="typingInput" 
+            style="position: absolute; left: -9999px; opacity: 0;"
+            autocomplete="off"
+            autocapitalize="off"
+            autocorrect="off"
+            spellcheck="false"
+        >
+
+        <!-- Live Statistics -->
+        <div id="liveStats" class="live-stats mb-4" style="display: none;">
+            <div class="row text-center">
+                <div class="col-6 col-md-3">
+                    <div class="stat-card">
+                        <div class="stat-value" id="liveTime">0.0s</div>
+                        <div class="stat-label">Time</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stat-card">
+                        <div class="stat-value" id="liveCPM">0</div>
+                        <div class="stat-label">CPM</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stat-card">
+                        <div class="stat-value" id="liveWPM">0</div>
+                        <div class="stat-label">WPM</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stat-card">
+                        <div class="stat-value" id="liveAccuracy">100%</div>
+                        <div class="stat-label">Accuracy</div>
+                    </div>
+                </div>
+            </div>
+            <div class="progress mt-3" style="height: 10px;">
+                <div id="progressBar" class="progress-bar bg-success" role="progressbar" style="width: 0%"></div>
+            </div>
+            <div class="text-center mt-2">
+                <small class="text-muted">
+                    <span id="wordsProgress">0/{{ words|length }}</span> words completed
+                </small>
+            </div>
+        </div>
+
+        <!-- Inline Results Display (shown after test completion) -->
+        <div id="trainingResults" class="alert alert-success mb-4 text-center" style="display: none;">
+            <h4 class="mb-2">🎉 Test Completed!</h4>
+            <div class="d-flex justify-content-center align-items-center gap-4 flex-wrap">
+                <div>
+                    <strong>WPM:</strong> <span id="finalWPM" class="fs-4 text-primary">0</span>
+                </div>
+                <div>
+                    <strong>Accuracy:</strong> <span id="finalAccuracy" class="fs-5">0%</span>
+                </div>
+                <div>
+                    <strong>Time:</strong> <span id="finalTime" class="fs-5">0s</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="text-center">
+            <button type="button" class="btn btn-outline-primary me-2" onclick="startNewTrainingTest()">
+                <i class="fas fa-redo"></i> New Test
+            </button>
+            <a href="{{ url_for('index') }}" class="btn btn-outline-secondary me-2">
+                <i class="fas fa-home"></i> Home
+            </a>
+            <a href="{{ url_for('stats') }}" class="btn btn-outline-secondary">
+                <i class="fas fa-chart-bar"></i> Statistics
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Data + options for JavaScript (executed before typing-test.js DOMContentLoaded) -->
+<script>
+    window.typingTestData = {
+        phrase: {{ phrase|tojson }},
+        words: {{ words|tojson }},
+        testType: 'training',
+        level: {{ level|tojson }},
+        levelOrder: {{ level_order|tojson }},
+        trainingLevels: {{ training_levels|tojson }}
+    };
+
+    window.typingTestOptions = {
+        onComplete: function(result) {
+            showTrainingResults(result);
+        }
+    };
+
+    function changeTrainingLevel() {
+        var level = document.getElementById('trainingLevel').value;
+        window.location.href = '/training?level=' + level;
+    }
+
+    function startNewTrainingTest() {
+        var level = document.getElementById('trainingLevel').value;
+        fetch('/new_training_test?level=' + level)
+            .then(function(r) { return r.json(); })
+            .then(function(data) {
+                if (data.status === 'success') {
+                    window.typingTestData.phrase = data.phrase;
+                    window.typingTestData.words = data.words;
+
+                    updateWordDisplayHTML(data.words);
+
+                    if (window.typingTest) {
+                        window.typingTest.resetWithNewData(data.phrase, data.words);
+                    }
+
+                    var resultsDiv = document.getElementById('trainingResults');
+                    if (resultsDiv) resultsDiv.style.display = 'none';
+                }
+            })
+            .catch(function() {
+                window.location.reload();
+            });
+    }
+
+    function nextLevel() {
+        var currentLevel = window.typingTestData.level;
+        var order = window.typingTestData.levelOrder;
+        var idx = order.indexOf(currentLevel);
+
+        if (idx < order.length - 1) {
+            window.location.href = '/training?level=' + order[idx + 1];
+        } else {
+            alert("Congratulations! You've completed all training levels!");
+            window.location.href = '/training?level=' + order[0];
+        }
+    }
+
+    function showTrainingResults(result) {
+        var el = document.getElementById('trainingResults');
+        var wpm = document.getElementById('finalWPM');
+        var acc = document.getElementById('finalAccuracy');
+        var tm = document.getElementById('finalTime');
+
+        if (el && wpm && acc && tm) {
+            wpm.textContent = result.wpm;
+            acc.textContent = result.accuracy + '%';
+            tm.textContent = result.time + 's';
+            el.style.display = 'block';
+            el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+    }
+</script>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/typing-test.js') }}"></script>
+{% endblock %}

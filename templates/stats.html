@@ -1,0 +1,163 @@
+{% extends "base.html" %}
+
+{% block title %}Statistics - Typing Test{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-10">
+        <!-- Header -->
+        <div class="text-center mb-4">
+            <h1 class="display-4 mb-3">Statistics</h1>
+            <p class="lead text-muted">
+                Track your typing progress and performance over time.
+            </p>
+        </div>
+
+        {% if history %}
+        <!-- Summary Statistics -->
+        <div class="row mb-4">
+            <div class="col-md-3">
+                <div class="stat-card-large text-center">
+                    <div class="stat-value-large text-primary" id="totalTests">{{ history|length }}</div>
+                    <div class="stat-label">Total Tests</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-card-large text-center">
+                    <div class="stat-value-large text-success" id="bestWPM">0</div>
+                    <div class="stat-label">Best WPM</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-card-large text-center">
+                    <div class="stat-value-large text-info" id="avgAccuracy">0%</div>
+                    <div class="stat-label">Avg Accuracy</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-card-large text-center">
+                    <div class="stat-value-large text-warning" id="avgCPM">0</div>
+                    <div class="stat-label">Avg CPM</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Performance Chart -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5 class="card-title mb-0">
+                    <i class="fas fa-chart-line"></i> Performance Over Time
+                </h5>
+            </div>
+            <div class="card-body">
+                <canvas id="performanceChart" height="100"></canvas>
+            </div>
+        </div>
+
+        <!-- Recent Tests Table -->
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="card-title mb-0">
+                    <i class="fas fa-list"></i> Recent Tests
+                </h5>
+                <button class="btn btn-sm btn-outline-danger" onclick="clearHistory()">
+                    <i class="fas fa-trash"></i> Clear History
+                </button>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-striped">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Type</th>
+                                <th>Time</th>
+                                <th>CPM</th>
+                                <th>WPM</th>
+                                <th>Accuracy</th>
+                                <th>Words</th>
+                                <th>Length</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for test in history[-20:]|reverse %}
+                            <tr>
+                                <td>{{ test.date }}</td>
+                                <td>
+                                    {% set tt = test.test_type|default('regular') %}
+                                    {% if tt == 'training' %}
+                                        <span class="badge bg-info">Training</span>
+                                    {% elif tt == 'numbers' %}
+                                        <span class="badge bg-secondary">Numbers</span>
+                                    {% elif tt == 'special_chars' %}
+                                        <span class="badge bg-dark">Special</span>
+                                    {% else %}
+                                        <span class="badge bg-primary">Regular</span>
+                                    {% endif %}
+                                </td>
+                                <td>{{ "%.1f"|format(test.time) }}s</td>
+                                <td>
+                                    <span class="badge bg-primary">{{ test.cpm }}</span>
+                                </td>
+                                <td>
+                                    <span class="badge bg-success">{{ test.wpm or (test.cpm / 5)|round(1) }}</span>
+                                </td>
+                                <td>
+                                    {% if test.accuracy >= 95 %}
+                                        <span class="badge bg-success">{{ test.accuracy }}%</span>
+                                    {% elif test.accuracy >= 80 %}
+                                        <span class="badge bg-warning">{{ test.accuracy }}%</span>
+                                    {% else %}
+                                        <span class="badge bg-danger">{{ test.accuracy }}%</span>
+                                    {% endif %}
+                                </td>
+                                <td>{{ test.correct_words }}/{{ test.total_words }}</td>
+                                <td>{{ test.phrase_length }} chars</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+                
+                {% if history|length > 20 %}
+                <div class="text-center mt-3">
+                    <small class="text-muted">
+                        Showing last 20 tests. Total: {{ history|length }} tests.
+                    </small>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+
+        {% else %}
+        <!-- No History -->
+        <div class="text-center py-5">
+            <div class="mb-4">
+                <i class="fas fa-chart-bar text-muted" style="font-size: 4rem;"></i>
+            </div>
+            <h3 class="text-muted">No typing tests completed yet</h3>
+            <p class="text-muted">Complete your first typing test to see statistics here.</p>
+            <a href="{{ url_for('index') }}" class="btn btn-primary">
+                <i class="fas fa-keyboard"></i> Start Your First Test
+            </a>
+        </div>
+        {% endif %}
+
+        <!-- Action Buttons -->
+        <div class="text-center mt-4">
+            <a href="{{ url_for('index') }}" class="btn btn-primary">
+                <i class="fas fa-keyboard"></i> Take New Test
+            </a>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+window.statsData = {{ history|tojson }};
+</script>
+<script src="{{ url_for('static', filename='js/stats.js') }}"></script>
+{% endblock %}
