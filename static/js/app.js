@@ -33,10 +33,7 @@ function toggleTheme() {
             themeIcon.className = newTheme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
             themeIcon.style.transform = 'rotate(0deg)';
         }, 150);
-    }
-    
-    // Show toast notification
-    showToast(`Switched to ${newTheme} mode`, 'success');
+    };
 }
 
 // Add smooth scrolling to anchor links
